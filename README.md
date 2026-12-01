@@ -4,7 +4,7 @@ Hi 👋 My name is Nandan K
 Data Scientist
 --------------
 
-I'm working professional in data for 1+ years.
+I'm working professional in data with good experience in agentic ai tech.
 
 * 🌍  I'm based in India
 
